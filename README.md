@@ -8,7 +8,7 @@ I build Arabic and English storefronts and the tools merchants use to manage ord
 
 | Project | What I built |
 | --- | --- |
-| [YUZU](https://github.com/Sala7kassab/YUZU) · Public source | A bilingual clothing store with Next.js, TypeScript and Supabase. The server recalculates prices before accepting an order. |
+| [YUZU](https://yuzu-opal-one.vercel.app/) · Live store | A bilingual clothing store with Next.js, TypeScript and Supabase. The server recalculates prices before accepting an order. |
 | [Pinky Store](https://pinky-store-c76.pages.dev/) · Live store | A storefront and a custom dashboard for managing orders and inventory with Cloudflare D1. |
 | [SISÉ](https://sise-store.sise-store.workers.dev/) · Live store | A fashion store with shipping integration and multiple payment options. |
 | [MAVI](https://mavi-store.pages.dev/) · Live store | A jewelry storefront with a 3D product viewer and Arabic and English navigation. |
